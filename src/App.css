@@ -1,0 +1,30 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+
+}
+.action-btn {
+  display: inline-flex;
+  gap: 0.4rem;
+  font-size: 0.78rem;
+}
+
+input.comment-input {
+  padding: 0.4rem;
+  margin-right:0.5rem
+}
+
+.reply-section {
+  margin-left: 0.65rem;
+  border: 1px solid bisque;
+  padding: 0.5rem;
+}
+
+button.user-btn {
+  margin-right: 0.5rem;
+}
+
+button.user-btn.active {
+  background:bisque
+}
